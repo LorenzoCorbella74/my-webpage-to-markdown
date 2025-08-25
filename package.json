@@ -1,0 +1,31 @@
+{
+  "name": "my-webpage-to-markdown",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "tsx ./index.ts https://coderprog.com/cloud-application-architecture-patterns A"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@extractus/article-extractor": "^8.0.19",
+    "@mozilla/readability": "^0.6.0",
+    "@postlight/parser": "^2.2.3",
+    "jsdom": "^26.1.0",
+    "puppeteer": "^24.17.0",
+    "rehype-parse": "^9.0.1",
+    "rehype-remark": "^10.0.1",
+    "remark-stringify": "^11.0.0",
+    "turndown": "^7.2.1",
+    "unified": "^11.0.5"
+  },
+  "devDependencies": {
+    "@types/jsdom": "^21.1.7",
+    "@types/node": "^24.3.0",
+    "@types/turndown": "^5.0.5",
+    "tsx": "^4.20.5"
+  }
+}
